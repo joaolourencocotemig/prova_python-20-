@@ -15,7 +15,7 @@ def carregar_dados(caminho_arquivo):
     df["quantidade"] = pd.to_numeric(df["quantidade"], errors="coerce").fillna(0)
     return df
 
-caminho_arquivo = r"prova_python(20)\numero_veiculos.csv"
+caminho_arquivo = r"numero_veiculos.csv"
 
 try:
     df = carregar_dados(caminho_arquivo)
